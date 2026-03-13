@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Landing Page</title>
+</head>
+
+<body>
+
+<h1>Welcome to my landing page</h1>
+<p>Contact me below 👇</p>
+
+<div data-tf-live="01HN8XYZABCDEF"></div>
+<script src="//embed.typeform.com/next/embed.js"></script>
+
+</body>
+</html>
